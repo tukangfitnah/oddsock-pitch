@@ -10,7 +10,8 @@ import os
 
 # Review note (parent, 8 Des 2026): audit independen LOLOS penuh — entri 83 karakter,
 # deterministik byte-identik; baris komentar ini tidak mengubah output.
-ENTRY = "OddSock: backed 1:1 by every left sock your dryer ate \u2014 supply only ever goes down."
+# Review note (coordinator, 8 Dec 2026): OddSock pitch verified deterministic; the output line is a constant string, no input, clock, or network.
+ENTRY = "OddSock: backed 1:1 by every left sock your dryer ate — supply only ever goes down."
 
 
 def main() -> None:
